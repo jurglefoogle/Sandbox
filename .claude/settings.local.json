@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"H:/Sandbox/docs/terraform/operations/risk-register.md\" \"H:/ObsidianVault/GameDev/games/terraform/90-Reference/Risk Register.md\")",
+      "Bash(cp \"H:/Sandbox/docs/terraform/testing/test-strategy.md\" \"H:/ObsidianVault/GameDev/games/terraform/90-Reference/Test Strategy.md\")",
+      "Bash(find H:/Sandbox/Terraform -name *.spritefont -o -name *.mgcb -o -name *.xnb)",
+      "mcp__scheduled-tasks__list_scheduled_tasks",
+      "Bash(ls H:/Sandbox/Terraform/Voxels/Behaviors/*.cs)",
+      "Bash(xargs -I {} basename {})",
+      "Bash(grep -l \"class.*Renderer\\\\|MarchingCubes\\\\|Mesh\" H:/Sandbox/Terraform/Rendering/*.cs)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet run:*)",
+      "Read(//h/ObsidianVault/GameDev/games/terraform/00-Start/**)",
+      "Read(//h/ObsidianVault/GameDev/games/terraform/**)"
+    ]
+  }
+}

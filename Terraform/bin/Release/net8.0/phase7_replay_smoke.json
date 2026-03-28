@@ -1,0 +1,31 @@
+{
+  "simVersion": 2,
+  "worldSeed": 123456789,
+  "entryCount": 2,
+  "commands": [
+    {
+      "tick": 0,
+      "type": "FillSphere",
+      "pos": { "x": 32, "y": 20, "z": 32 },
+      "radius": 1.0,
+      "forceStrength": 0.0,
+      "forceDir": { "x": 0.0, "y": 0.0, "z": 0.0 },
+      "voxel": {
+        "type": "Sand",
+        "density": 200,
+        "moisture": 0,
+        "hasGrass": false,
+        "isSettled": false,
+        "velocityY": 0.0
+      }
+    },
+    {
+      "tick": 0,
+      "type": "WakeSphere",
+      "pos": { "x": 32, "y": 20, "z": 32 },
+      "radius": 4.0,
+      "forceStrength": 0.0,
+      "forceDir": { "x": 0.0, "y": 0.0, "z": 0.0 }
+    }
+  ]
+}
